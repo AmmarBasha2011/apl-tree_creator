@@ -1,20 +1,20 @@
 {
-  "name": "tree_creator",
-  "package": "tree-creator",
-  "version": "1.0.0",
-  "title": "مكتبة tree_creator — مكتبة tree_creator للغة APL للغة APL",
-  "description": "مكتبة tree_creator للغة APL. كلمات عربية للغة APL تلف حزمة tree_creator.",
-  "entry": "tree_creator_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tree-creator"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tree_creator"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tree_creator"
+ "name": "tree_creator",
+ "package": "tree-creator",
+ "version": "1.0.0",
+ "title": "مكتبة tree_creator للغة APL",
+ "description": "مكتبة tree_creator للغة APL. كلمات عربية للغة APL تلف حزمة tree_creator.",
+ "entry": "tree_creator_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tree-creator"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tree_creator"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tree_creator"
 }
